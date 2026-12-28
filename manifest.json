@@ -9,15 +9,15 @@
   "author": {
     "name": "BP Tech Solutions",
     "email": "bp@example.com",
-    "url": "https://github.com/tabletman"
+    "url": "https://github.com/bcperk"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/tabletman/pluggist"
+    "url": "https://github.com/bcperk/pluggist"
   },
   "homepage": "https://pluggist.com",
-  "documentation": "https://github.com/tabletman/pluggist/blob/main/README.md",
-  "support": "https://github.com/tabletman/pluggist/issues",
+  "documentation": "https://github.com/bcperk/pluggist/blob/main/README.md",
+  "support": "https://github.com/bcperk/pluggist/issues",
   "server": {
     "type": "node",
     "entry_point": "mcp-server/index.js",
