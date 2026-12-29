@@ -208,7 +208,7 @@ jobs:
 
 ## Contact Points
 
-- **Development**: github.com/tabletman/pluggist
+- **Development**: github.com/bcperk/pluggist
 - **Demo**: pluggist.com
 - **Partners**: partners@pluggist.com
 - **Support**: support@pluggist.com

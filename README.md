@@ -41,7 +41,7 @@ An MCP-powered AI assistant that:
 
 ```bash
 # Clone the repository
-git clone https://github.com/tabletman/pluggist.git
+git clone https://github.com/bcperk/pluggist.git
 cd pluggist
 
 # Install dependencies

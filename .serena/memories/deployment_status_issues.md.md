@@ -4,7 +4,7 @@
 - **Platform**: Vercel
 - **Project ID**: prj_mamaMPV1x4wv3fCu1o7O7s62eYed
 - **Team**: tabletman
-- **Repository**: github.com/tabletman/pluggist (private)
+- **Repository**: github.com/bcperk/pluggist (private)
 - **Current URL**: pluggist.vercel.app
 - **Target Domain**: pluggist.com (purchased through Vercel, needs configuration)
 
